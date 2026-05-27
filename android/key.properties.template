@@ -1,0 +1,11 @@
+# android/key.properties
+# ⚠️  RENAME TO key.properties — DO NOT COMMIT — ADD TO .gitignore
+#
+# Generate keystore once:
+#   keytool -genkey -v -keystore ~/agpeya-release.jks \
+#           -keyalg RSA -keysize 2048 -validity 10000 -alias agpeya
+
+storePassword=REPLACE_WITH_STORE_PASSWORD
+keyPassword=REPLACE_WITH_KEY_PASSWORD
+keyAlias=agpeya
+storeFile=/Users/YOU/agpeya-release.jks
